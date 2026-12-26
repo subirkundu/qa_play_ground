@@ -1,0 +1,17 @@
+{
+  "name": "qa-playground-bank-automation",
+  "version": "1.0.0",
+  "description": "Playwright JavaScript Page Object Model automation framework for QA Playground Bank (QAP-BANK-001)",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "dotenv": "^16.5.0"
+  }
+}
