@@ -4,9 +4,7 @@ const { AUTH_NEGATIVE_DATA, LOGIN_ERROR_MESSAGES } = require('../test-data/auth.
 
 test.describe('QA Playground Bank — Authentication', () => {
   test('TC-BANK-002: Successful Login with Valid Standard User Credentials', async ({
-    loginPage,
-    dashboardPage,
-    appShell,
+    loginPage,dashboardPage,appShell,
   }) => {
     const { username, password } = getCredentials();
 

@@ -38,8 +38,7 @@ test.describe('QA Playground Bank — Account Creation Validation', () => {
   });
 
   test(`${ACCOUNT_VALIDATION_DATA.blankOrWhitespaceName.tcId}: Prevent Account Creation When Account Name Is Blank or Whitespace`, async ({
-    accountsPage,
-    addAccountModal,
+accountsPage,addAccountModal,
   }) => {
     const data = ACCOUNT_VALIDATION_DATA.blankOrWhitespaceName;
     const initialRowCount = await accountsPage.getAccountRowCount();

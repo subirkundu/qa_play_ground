@@ -1,4 +1,5 @@
 const { test } = require('../fixtures/bankFixtures');
+
 const {
   getCredentials,
   CHECKING_ACCOUNT_DATA,
