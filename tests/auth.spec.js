@@ -81,4 +81,5 @@ test.describe('QA Playground Bank — Authentication', () => {
       await loginPage.expectError(LOGIN_ERROR_MESSAGES.lockedAccount);
     });
   });
+  
 });
